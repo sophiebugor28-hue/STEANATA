@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <title>Стената на срама</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --blue-dark: #0a2540;
+            --blue-main: #1e4fd8;
+            --blue-light: #e6ecff;
+            --text-dark: #1a1a1a;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--blue-light);
+            color: var(--text-dark);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--blue-dark), var(--blue-main));
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8rem;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .disclaimer {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background: #ffffff;
+            border-left: 5px solid var(--blue-main);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+            padding: 20px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+        }
+
+        .photo {
+            width: 100%;
+            height: 160px;
+            background: linear-gradient(135deg, #c7d2ff, #a5b4fc);
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .role {
+            font-size: 0.9rem;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .status {
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            background: #e0e7ff;
+            color: var(--blue-dark);
+            margin-bottom: 10px;
+        }
+
+        .case {
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 10px;
+            font-size: 0.85rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Стената на срама</h1>
+    <p>Архив на публично документирани политически скандали</p>
+</header>
+
+<section class="disclaimer">
+    <strong>Дисклеймър:</strong><br>
+    Информацията, представена на този сайт, се основава на публично достъпни
+    журналистически разследвания, съдебни документи и официални източници.
+    Сайтът не твърди вина, а представя факти и медийни публикации с информативна цел.
+</section>
+
+<section class="container">
+    <div class="grid">
+
+        <div class="card">
+            <div class="photo"></div>
+            <div class="name">Политик Примеров</div>
+            <div class="role">Бивш министър</div>
+            <div class="status">Разследван</div>
+            <div class="case">
+                Обществени поръчки и конфликт на интереси, отразени в медийни разследвания.
+            </div>
+        </div>
+
+        <div class="card">
+
+<div class="photo"></div>
+            <div class="name">Иван Демов</div>
+            <div class="role">Народен представител</div>
+            <div class="status">Обвинен</div>
+            <div class="case">
+                Съмнения за злоупотреба с европейски средства.
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="photo"></div>
+            <div class="name">Мария Стойчева</div>
+            <div class="role">Бивш кмет</div>
+            <div class="status">Прекратено дело</div>
+            <div class="case">
+                Разследване за имотни сделки, впоследствие прекратено.
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="photo"></div>
+            <div class="name">Георги Николов</div>
+            <div class="role">Партиен лидер</div>
+            <div class="status">В съдебен процес</div>
+            <div class="case">
+                Делo, свързано с финансиране на партията.
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="photo"></div>
+            <div class="name">Александър Петров</div>
+            <div class="role">Бивш заместник-министър</div>
+            <div class="status">Оправдан</div>
+            <div class="case">
+                Обвинения за корупция, приключили с оправдателна присъда.
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2025 Стената на срама • Информационен архив
+</footer>
+
+</body>
+</html>
+
+	⁃	
